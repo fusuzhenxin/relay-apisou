@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">RelayFor logo</title>
+  <desc id="desc">Four blue crescents, each separated into a light and dark face by an unoutlined curved color boundary, surround an enlarged overlapping four-point star.</desc>
+  <defs>
+    <linearGradient id="c0" x1="60" y1="22" x2="160" y2="112" gradientUnits="userSpaceOnUse"><stop stop-color="#81D4FA"/><stop offset="1" stop-color="#03A9F4"/></linearGradient>
+    <linearGradient id="c1" x1="188" y1="70" x2="116" y2="168" gradientUnits="userSpaceOnUse"><stop stop-color="#4FC3F7"/><stop offset="1" stop-color="#0288D1"/></linearGradient>
+    <linearGradient id="c2" x1="160" y1="195" x2="76" y2="119" gradientUnits="userSpaceOnUse"><stop stop-color="#29B6F6"/><stop offset="1" stop-color="#0277BD"/></linearGradient>
+    <linearGradient id="c3" x1="41" y1="155" x2="119" y2="85" gradientUnits="userSpaceOnUse"><stop stop-color="#81D4FA"/><stop offset="1" stop-color="#039BE5"/></linearGradient>
+    <linearGradient id="star" x1="94" y1="87" x2="147" y2="154" gradientUnits="userSpaceOnUse"><stop stop-color="#D4F2FF"/><stop offset=".48" stop-color="#81D4FA"/><stop offset="1" stop-color="#29B6F6"/></linearGradient></defs>
+  <g id="crescent-0" transform="rotate(0 120 120)">
+    <path d="M99 100 C77 84 72 60 86 43 C101 19 130 18 152 30 C173 42 181 56 183 68 C158 48 139 43 123 55 C108 65 107 84 120 97 L128 106 C117 107 106 106 99 100 Z" fill="url(#c0)"/>
+    <path d="M128 106 C96 106 81 76 97 49 C117 21 155 33 183 68 C158 48 139 43 123 55 C108 65 107 84 120 97 L128 106 Z" fill="#00578F" fill-opacity=".36"/>
+  </g>
+  <g id="crescent-1" transform="rotate(90 120 120)">
+    <path d="M99 100 C77 84 72 60 86 43 C101 19 130 18 152 30 C173 42 181 56 183 68 C158 48 139 43 123 55 C108 65 107 84 120 97 L128 106 C117 107 106 106 99 100 Z" fill="url(#c1)"/>
+    <path d="M128 106 C96 106 81 76 97 49 C117 21 155 33 183 68 C158 48 139 43 123 55 C108 65 107 84 120 97 L128 106 Z" fill="#00578F" fill-opacity=".36"/>
+  </g>
+  <g id="crescent-2" transform="rotate(180 120 120)">
+    <path d="M99 100 C77 84 72 60 86 43 C101 19 130 18 152 30 C173 42 181 56 183 68 C158 48 139 43 123 55 C108 65 107 84 120 97 L128 106 C117 107 106 106 99 100 Z" fill="url(#c2)"/>
+    <path d="M128 106 C96 106 81 76 97 49 C117 21 155 33 183 68 C158 48 139 43 123 55 C108 65 107 84 120 97 L128 106 Z" fill="#00578F" fill-opacity=".36"/>
+  </g>
+  <g id="crescent-3" transform="rotate(270 120 120)">
+    <path d="M99 100 C77 84 72 60 86 43 C101 19 130 18 152 30 C173 42 181 56 183 68 C158 48 139 43 123 55 C108 65 107 84 120 97 L128 106 C117 107 106 106 99 100 Z" fill="url(#c3)"/>
+    <path d="M128 106 C96 106 81 76 97 49 C117 21 155 33 183 68 C158 48 139 43 123 55 C108 65 107 84 120 97 L128 106 Z" fill="#00578F" fill-opacity=".36"/>
+  </g>
+  <path d="M120 80 C126.667 102.222 137.778 113.333 160 120 C137.778 126.667 126.667 137.778 120 160 C113.333 137.778 102.222 126.667 80 120 C102.222 113.333 113.333 102.222 120 80 Z" fill="url(#star)"/>
+</svg>
